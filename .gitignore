@@ -1,0 +1,8 @@
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+Config/Google.xcconfig
+.DS_Store
+build/
+Config/Signing.local.xcconfig

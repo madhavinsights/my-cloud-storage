@@ -1,0 +1,8 @@
+// Copy this file to Config/Google.xcconfig and fill in your Desktop OAuth client.
+// See Docs/GOOGLE_SETUP.md. Keep Google.xcconfig out of source control.
+// Note: xcconfig treats "//" as a comment, so do not paste URLs here.
+
+GOOGLE_CLIENT_ID = 1234567890-abcdefg.apps.googleusercontent.com
+// Google issues a "client secret" for Desktop clients. It is not treated as confidential
+// for installed apps (PKCE protects the sign-in), but leave it empty if your client has none.
+GOOGLE_CLIENT_SECRET =

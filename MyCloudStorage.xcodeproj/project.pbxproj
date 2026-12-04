@@ -1,0 +1,1024 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		011968461AF3CDF1AA1B56A4 = {
+			isa = PBXBuildFile;
+			fileRef = 6B0D25DFABB8324F05D9474D;
+		};
+		071E16BC153581179E2C6596 = {
+			isa = PBXBuildFile;
+			fileRef = 1FA3B227477B4DC0A0F802FC;
+		};
+		1101CC25C65391A39752F90E = {
+			isa = PBXBuildFile;
+			fileRef = 577B4F5DEC20B4B36F62DD95;
+		};
+		122135FC448E4439EE6EF1A6 = {
+			isa = PBXBuildFile;
+			fileRef = DBBEEE981E62F4E5F52AF5B7;
+		};
+		151680AEB8651C6EBEA066AF = {
+			isa = PBXBuildFile;
+			fileRef = D6BCBAC8679AB3B55A61B5C6;
+		};
+		23C6F792724750EC3D003402 = {
+			isa = PBXBuildFile;
+			fileRef = D573E06D516FB58E7FA10F6A;
+		};
+		23D8152BA908D8A76BE7EAE6 = {
+			isa = PBXBuildFile;
+			fileRef = 33E5001EB02B557CB429C66F;
+		};
+		23E7E643F38F2DC13E6575AD = {
+			isa = PBXBuildFile;
+			fileRef = ABD69FA14CD94C4F81C9EB22;
+		};
+		2DC69A59B8A3ADE106B5D7FA = {
+			isa = PBXBuildFile;
+			fileRef = 577B4F5DEC20B4B36F62DD95;
+		};
+		3ADF46BD809C5FF0AB8C79DD = {
+			isa = PBXBuildFile;
+			fileRef = B7B270A01D9DAE271A66E23C;
+		};
+		3FA1E8EF02117C4558E504FF = {
+			isa = PBXBuildFile;
+			fileRef = CC93890F9E9B0278AA9D1553;
+		};
+		4021ECEE612D81669C0855B7 = {
+			isa = PBXBuildFile;
+			fileRef = D2A2963C3098239C8F448F38;
+		};
+		42FC93E403711A571B5A9787 = {
+			isa = PBXBuildFile;
+			fileRef = 5D8798CF371A7AE35CBD55C8;
+		};
+		499F63E98F909452BA1258FF = {
+			isa = PBXBuildFile;
+			fileRef = B7B270A01D9DAE271A66E23C;
+		};
+		4BE065FE090E76692F9CA398 = {
+			isa = PBXBuildFile;
+			fileRef = 3284091ACE1C3E27DFC1380F;
+		};
+		4BFCB90BA7EEF8999E4263BD = {
+			isa = PBXBuildFile;
+			fileRef = F0FAC3D25B86B2BD506147CC;
+		};
+		4E3E5B75712C472DFC1DE4AC = {
+			isa = PBXBuildFile;
+			fileRef = A4EBE891F52ECA7B2B875D7A;
+		};
+		4EE17BAB61989F612E3D7401 = {
+			isa = PBXBuildFile;
+			fileRef = 33E5001EB02B557CB429C66F;
+		};
+		51FFCC3E383425609FA71B73 = {
+			isa = PBXBuildFile;
+			fileRef = 0D3EA5214F0A10DC54036299;
+		};
+		5392D5FCBB17E72617D7E2C6 = {
+			isa = PBXBuildFile;
+			fileRef = A2E8A912477E48AA77EF0D9B;
+		};
+		5DE47B7DB08521BBE77E5C00 = {
+			isa = PBXBuildFile;
+			fileRef = DA334725EF19D1194B45BBFC;
+		};
+		6684384FCD8BB6C4F78F2B90 = {
+			isa = PBXBuildFile;
+			fileRef = 35F2CFCFA40352958DCBDA14;
+		};
+		6F15F71EF8A3D53033D9034B = {
+			isa = PBXBuildFile;
+			fileRef = DBBEEE981E62F4E5F52AF5B7;
+		};
+		78A85341E040737AC83A0CFE = {
+			isa = PBXBuildFile;
+			fileRef = F03CF711AC7DD2561CB5E1C6;
+		};
+		794A825254B09A5D2BB11581 = {
+			isa = PBXBuildFile;
+			fileRef = A2E8A912477E48AA77EF0D9B;
+		};
+		79B13AFD1DFB9E43D737F76F = {
+			isa = PBXBuildFile;
+			fileRef = 96E5E7506A3ABE4C5FCBA3BC;
+		};
+		7CD30C5AA91D2B85596E524A = {
+			isa = PBXBuildFile;
+			fileRef = 3C58F260DF9B45CE74FD5450;
+		};
+		7D2B0D760F4938A7C1684181 = {
+			isa = PBXBuildFile;
+			fileRef = 48761C919C30CE8665883D1F;
+		};
+		871E2309BB9C6784E6D18F0C = {
+			isa = PBXBuildFile;
+			fileRef = D2A2963C3098239C8F448F38;
+		};
+		913340B14F433A89AEF642F4 = {
+			isa = PBXBuildFile;
+			fileRef = ABD69FA14CD94C4F81C9EB22;
+		};
+		91C7C267209066DF57372956 = {
+			isa = PBXBuildFile;
+			fileRef = 6658ED986A8BFF62C0EBCAF3;
+		};
+		92AC4633B847763622B61B1D = {
+			isa = PBXBuildFile;
+			fileRef = 0CD3A7FC94372177D7C09290;
+		};
+		94F66793F920694CA91B38FC = {
+			isa = PBXBuildFile;
+			fileRef = FCD84471748E3F4C4AD7318B;
+		};
+		9D855A1E5B3A9C2BB7FE48C6 = {
+			isa = PBXBuildFile;
+			fileRef = E864E4F96BF1F9B891C9AEC6;
+		};
+		A0CE545C8D1B9BE95269170E = {
+			isa = PBXBuildFile;
+			fileRef = DA334725EF19D1194B45BBFC;
+		};
+		A201EA538EBA94234830C4AA = {
+			isa = PBXBuildFile;
+			fileRef = C3B1A5244FB03E7F0774499C;
+		};
+		AA200728F18D759408BC5FA2 = {
+			isa = PBXBuildFile;
+			fileRef = 6B0D25DFABB8324F05D9474D;
+		};
+		ADF115D02DE33D155EF7EF61 = {
+			isa = PBXBuildFile;
+			fileRef = 1FA3B227477B4DC0A0F802FC;
+		};
+		B2DB8DE01E3B8C7991283FF2 = {
+			isa = PBXBuildFile;
+			fileRef = 67084DC6AA75D5EB30024A92;
+		};
+		BA6E24ABBE432D66118BFE63 = {
+			isa = PBXBuildFile;
+			fileRef = 949BB0EB5B157497A0F83DDC;
+		};
+		C001DC6B5B08E8B5CB6556BA = {
+			isa = PBXBuildFile;
+			fileRef = F0FAC3D25B86B2BD506147CC;
+		};
+		C71DC99617120BACA93E92E4 = {
+			isa = PBXBuildFile;
+			fileRef = 13A85C24E572988E8B5372C7;
+		};
+		CF70FCF025E5FEC20A31AB99 = {
+			isa = PBXBuildFile;
+			fileRef = 48761C919C30CE8665883D1F;
+		};
+		CF9927FF16CEE6F5BDC6C316 = {
+			isa = PBXBuildFile;
+			fileRef = C846A9D32869F590D9009ABE;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		D470512C5CBB86CA4DADBA20 = {
+			isa = PBXBuildFile;
+			fileRef = C4E5660EB7D0A0F4525D5FA8;
+		};
+		D52B9C339E24D01B580BDE0B = {
+			isa = PBXBuildFile;
+			fileRef = E864E4F96BF1F9B891C9AEC6;
+		};
+		D957C16F546EF9B99FDF6173 = {
+			isa = PBXBuildFile;
+			fileRef = D6F48B4A78CB88E500AFF939;
+		};
+		D9CF631213F17749B11FDB13 = {
+			isa = PBXBuildFile;
+			fileRef = 06C021C11BDAA96F02CF47B5;
+		};
+		E3A7370C2272893BFD986F45 = {
+			isa = PBXBuildFile;
+			fileRef = F03CF711AC7DD2561CB5E1C6;
+		};
+		EEE37E7B6C7937EDFFBE3169 = {
+			isa = PBXBuildFile;
+			fileRef = 3C58F260DF9B45CE74FD5450;
+		};
+		EEFBEB621B552F064E66847A = {
+			isa = PBXBuildFile;
+			fileRef = 5D8798CF371A7AE35CBD55C8;
+		};
+		EF0CC6777E3855723ABB958B = {
+			isa = PBXBuildFile;
+			fileRef = 06C021C11BDAA96F02CF47B5;
+		};
+		F5613A1213F33252DF404470 = {
+			isa = PBXBuildFile;
+			fileRef = 3284091ACE1C3E27DFC1380F;
+		};
+		FDC44AC437882683663C92A3 = {
+			isa = PBXBuildFile;
+			fileRef = D6F48B4A78CB88E500AFF939;
+		};
+		FE50C929A9C12C1F51C66334 = {
+			isa = PBXBuildFile;
+			fileRef = D573E06D516FB58E7FA10F6A;
+		};
+		FE511B4B9183ED9CC9480E5A = {
+			isa = PBXBuildFile;
+			fileRef = 0D3EA5214F0A10DC54036299;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6DE1494D6B9BC63E3D72F64D = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595;
+			proxyType = 1;
+			remoteGlobalIDString = 5DC61D677659CB93EE502EBC;
+			remoteInfo = MyCloudStorageFileProvider;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3769550BEC446D779F5C3557 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CF9927FF16CEE6F5BDC6C316,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		06C021C11BDAA96F02CF47B5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Models.swift;
+			sourceTree = "<group>";
+		};
+		0CD3A7FC94372177D7C09290 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = TransfersView.swift;
+			sourceTree = "<group>";
+		};
+		0D3EA5214F0A10DC54036299 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DriveAPI.swift;
+			sourceTree = "<group>";
+		};
+		1349E9232C11C8CA299A52C2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		13A85C24E572988E8B5372C7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = FileProviderEnumerator.swift;
+			sourceTree = "<group>";
+		};
+		1FA3B227477B4DC0A0F802FC = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = LayoutService.swift;
+			sourceTree = "<group>";
+		};
+		3284091ACE1C3E27DFC1380F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AccountManager.swift;
+			sourceTree = "<group>";
+		};
+		33E5001EB02B557CB429C66F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Indexer.swift;
+			sourceTree = "<group>";
+		};
+		35F2CFCFA40352958DCBDA14 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = MyCloudStorageApp.swift;
+			sourceTree = "<group>";
+		};
+		3C58F260DF9B45CE74FD5450 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = TokenStore.swift;
+			sourceTree = "<group>";
+		};
+		48761C919C30CE8665883D1F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Placement.swift;
+			sourceTree = "<group>";
+		};
+		577B4F5DEC20B4B36F62DD95 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.text-based-dylib-definition";
+			name = libsqlite3.tbd;
+			path = usr/lib/libsqlite3.tbd;
+			sourceTree = SDKROOT;
+		};
+		5D8798CF371A7AE35CBD55C8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = LayoutBackup.swift;
+			sourceTree = "<group>";
+		};
+		6658ED986A8BFF62C0EBCAF3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = FinderDomain.swift;
+			sourceTree = "<group>";
+		};
+		67084DC6AA75D5EB30024A92 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SettingsView.swift;
+			sourceTree = "<group>";
+		};
+		6B0D25DFABB8324F05D9474D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CoreError.swift;
+			sourceTree = "<group>";
+		};
+		8A6F5D3B01CEFDEC8D3B4F68 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			path = MyCloudStorage.entitlements;
+			sourceTree = "<group>";
+		};
+		949BB0EB5B157497A0F83DDC = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = FileProviderItem.swift;
+			sourceTree = "<group>";
+		};
+		9525A1CB1A45A3269DED28C2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			path = FileProvider.entitlements;
+			sourceTree = "<group>";
+		};
+		96E5E7506A3ABE4C5FCBA3BC = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AppModel.swift;
+			sourceTree = "<group>";
+		};
+		A2E8A912477E48AA77EF0D9B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DriveClient.swift;
+			sourceTree = "<group>";
+		};
+		A4EBE891F52ECA7B2B875D7A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = FileProviderExtension.swift;
+			sourceTree = "<group>";
+		};
+		AB01CFF9E400C74B7AFEA10F = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = Signing.xcconfig;
+			sourceTree = "<group>";
+		};
+		ABD69FA14CD94C4F81C9EB22 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = TransferEngine.swift;
+			sourceTree = "<group>";
+		};
+		B0D1658221DC015E6F0FE7E6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = Google.example.xcconfig;
+			sourceTree = "<group>";
+		};
+		B7B270A01D9DAE271A66E23C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Database.swift;
+			sourceTree = "<group>";
+		};
+		C3B1A5244FB03E7F0774499C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ContentView.swift;
+			sourceTree = "<group>";
+		};
+		C4E5660EB7D0A0F4525D5FA8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SearchView.swift;
+			sourceTree = "<group>";
+		};
+		C846A9D32869F590D9009ABE = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = MyCloudStorageFileProvider.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		CC93890F9E9B0278AA9D1553 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = StorageView.swift;
+			sourceTree = "<group>";
+		};
+		D2A2963C3098239C8F448F38 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AppConfig.swift;
+			sourceTree = "<group>";
+		};
+		D573E06D516FB58E7FA10F6A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = StorageReport.swift;
+			sourceTree = "<group>";
+		};
+		D6BCBAC8679AB3B55A61B5C6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AttentionView.swift;
+			sourceTree = "<group>";
+		};
+		D6F48B4A78CB88E500AFF939 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GoogleOAuth.swift;
+			sourceTree = "<group>";
+		};
+		DA334725EF19D1194B45BBFC = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Nodes.swift;
+			sourceTree = "<group>";
+		};
+		DBBEEE981E62F4E5F52AF5B7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SearchEngine.swift;
+			sourceTree = "<group>";
+		};
+		E864E4F96BF1F9B891C9AEC6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Store.swift;
+			sourceTree = "<group>";
+		};
+		ED82D96BB39DAA5D66FD5D78 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		F03CF711AC7DD2561CB5E1C6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = UploadEngine.swift;
+			sourceTree = "<group>";
+		};
+		F0FAC3D25B86B2BD506147CC = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CoreEnvironment.swift;
+			sourceTree = "<group>";
+		};
+		F91288DB192297DC903FE08C = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = MyCloudStorage.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		FCD84471748E3F4C4AD7318B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AccountsView.swift;
+			sourceTree = "<group>";
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		184A3D3AC0D7ED7B182F4110 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2DC69A59B8A3ADE106B5D7FA,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4163712B02ACFC02BA9BD642 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1101CC25C65391A39752F90E,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1B203A6A991A356DC7811E6F = {
+			isa = PBXGroup;
+			children = (
+				2F43251F8995EEFEAB51F44C,
+				9B4D137351560104AF55F953,
+				629652A570049CE2B3359E3B,
+				570EA88F1B988F65E557A75D,
+				D305C719ED29C1580ACA5143,
+			);
+			path = CloudCore;
+			sourceTree = "<group>";
+		};
+		267AEBE1BACFD8AB573455B5 = {
+			isa = PBXGroup;
+			children = (
+				1349E9232C11C8CA299A52C2,
+				8A6F5D3B01CEFDEC8D3B4F68,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2AC8BA37DAC32D5437812408 = {
+			isa = PBXGroup;
+			children = (
+				F91288DB192297DC903FE08C,
+				C846A9D32869F590D9009ABE,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2F43251F8995EEFEAB51F44C = {
+			isa = PBXGroup;
+			children = (
+				0D3EA5214F0A10DC54036299,
+				A2E8A912477E48AA77EF0D9B,
+				D6F48B4A78CB88E500AFF939,
+				3C58F260DF9B45CE74FD5450,
+			);
+			path = Drive;
+			sourceTree = "<group>";
+		};
+		383D757645B5B01E5BF68DAC = {
+			isa = PBXGroup;
+			children = (
+				1B203A6A991A356DC7811E6F,
+				D27CCF94A451168E19766ADC,
+				B2D87747E4FD880FE0D75E10,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		570EA88F1B988F65E557A75D = {
+			isa = PBXGroup;
+			children = (
+				B7B270A01D9DAE271A66E23C,
+				E864E4F96BF1F9B891C9AEC6,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		5A559843A90E30B141C300FB = {
+			isa = PBXGroup;
+			children = (
+				577B4F5DEC20B4B36F62DD95,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		629652A570049CE2B3359E3B = {
+			isa = PBXGroup;
+			children = (
+				06C021C11BDAA96F02CF47B5,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		76B2665FCFBD19F1940584DA = {
+			isa = PBXGroup;
+			children = (
+				ED82D96BB39DAA5D66FD5D78,
+				9525A1CB1A45A3269DED28C2,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		96E5A907043F19CB984D3F5B = {
+			isa = PBXGroup;
+			children = (
+				267AEBE1BACFD8AB573455B5,
+				76B2665FCFBD19F1940584DA,
+				D1F831BEDADE6D7706CCBA24,
+				383D757645B5B01E5BF68DAC,
+				5A559843A90E30B141C300FB,
+				2AC8BA37DAC32D5437812408,
+			);
+			sourceTree = "<group>";
+		};
+		9B4D137351560104AF55F953 = {
+			isa = PBXGroup;
+			children = (
+				3284091ACE1C3E27DFC1380F,
+				F0FAC3D25B86B2BD506147CC,
+				33E5001EB02B557CB429C66F,
+				5D8798CF371A7AE35CBD55C8,
+				1FA3B227477B4DC0A0F802FC,
+				DA334725EF19D1194B45BBFC,
+				48761C919C30CE8665883D1F,
+				DBBEEE981E62F4E5F52AF5B7,
+				D573E06D516FB58E7FA10F6A,
+				ABD69FA14CD94C4F81C9EB22,
+				F03CF711AC7DD2561CB5E1C6,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		B2D87747E4FD880FE0D75E10 = {
+			isa = PBXGroup;
+			children = (
+				96E5E7506A3ABE4C5FCBA3BC,
+				6658ED986A8BFF62C0EBCAF3,
+				35F2CFCFA40352958DCBDA14,
+				FE064FBEACCCD54E004E6C46,
+			);
+			path = MyCloudStorageApp;
+			sourceTree = "<group>";
+		};
+		D1F831BEDADE6D7706CCBA24 = {
+			isa = PBXGroup;
+			children = (
+				AB01CFF9E400C74B7AFEA10F,
+				B0D1658221DC015E6F0FE7E6,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		D27CCF94A451168E19766ADC = {
+			isa = PBXGroup;
+			children = (
+				13A85C24E572988E8B5372C7,
+				A4EBE891F52ECA7B2B875D7A,
+				949BB0EB5B157497A0F83DDC,
+			);
+			path = FileProviderExtension;
+			sourceTree = "<group>";
+		};
+		D305C719ED29C1580ACA5143 = {
+			isa = PBXGroup;
+			children = (
+				D2A2963C3098239C8F448F38,
+				6B0D25DFABB8324F05D9474D,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		FE064FBEACCCD54E004E6C46 = {
+			isa = PBXGroup;
+			children = (
+				FCD84471748E3F4C4AD7318B,
+				D6BCBAC8679AB3B55A61B5C6,
+				C3B1A5244FB03E7F0774499C,
+				C4E5660EB7D0A0F4525D5FA8,
+				67084DC6AA75D5EB30024A92,
+				CC93890F9E9B0278AA9D1553,
+				0CD3A7FC94372177D7C09290,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5DC61D677659CB93EE502EBC = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3F151163F18D9939F677F976;
+			buildPhases = (
+				4685E8B8D0D77E7DE5A8F53B,
+				4163712B02ACFC02BA9BD642,
+				D61F80CD30A57F8E4C1BD81B,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MyCloudStorageFileProvider;
+			productName = MyCloudStorageFileProvider;
+			productReference = C846A9D32869F590D9009ABE;
+			productType = "com.apple.product-type.app-extension";
+		};
+		ACC9652797AB670E77D9DAEA = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6806CF7B08C9A4DEF250C948;
+			buildPhases = (
+				E619FD91F7807FBFE25AE60E,
+				184A3D3AC0D7ED7B182F4110,
+				22EF4D5156DF8BFEACA23EFA,
+				3769550BEC446D779F5C3557,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAEDFC77E30439AB033F06E1,
+			);
+			name = MyCloudStorage;
+			productName = MyCloudStorage;
+			productReference = F91288DB192297DC903FE08C;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = A1806D8FE767B99D399E13F3;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 96E5A907043F19CB984D3F5B;
+			productRefGroup = 2AC8BA37DAC32D5437812408;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ACC9652797AB670E77D9DAEA,
+				5DC61D677659CB93EE502EBC,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		22EF4D5156DF8BFEACA23EFA = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D61F80CD30A57F8E4C1BD81B = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4685E8B8D0D77E7DE5A8F53B = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE511B4B9183ED9CC9480E5A,
+				794A825254B09A5D2BB11581,
+				FDC44AC437882683663C92A3,
+				EEE37E7B6C7937EDFFBE3169,
+				4BE065FE090E76692F9CA398,
+				C001DC6B5B08E8B5CB6556BA,
+				23D8152BA908D8A76BE7EAE6,
+				42FC93E403711A571B5A9787,
+				ADF115D02DE33D155EF7EF61,
+				5DE47B7DB08521BBE77E5C00,
+				CF70FCF025E5FEC20A31AB99,
+				6F15F71EF8A3D53033D9034B,
+				FE50C929A9C12C1F51C66334,
+				23E7E643F38F2DC13E6575AD,
+				E3A7370C2272893BFD986F45,
+				D9CF631213F17749B11FDB13,
+				499F63E98F909452BA1258FF,
+				9D855A1E5B3A9C2BB7FE48C6,
+				871E2309BB9C6784E6D18F0C,
+				AA200728F18D759408BC5FA2,
+				C71DC99617120BACA93E92E4,
+				4E3E5B75712C472DFC1DE4AC,
+				BA6E24ABBE432D66118BFE63,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E619FD91F7807FBFE25AE60E = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51FFCC3E383425609FA71B73,
+				5392D5FCBB17E72617D7E2C6,
+				D957C16F546EF9B99FDF6173,
+				7CD30C5AA91D2B85596E524A,
+				F5613A1213F33252DF404470,
+				4BFCB90BA7EEF8999E4263BD,
+				4EE17BAB61989F612E3D7401,
+				EEFBEB621B552F064E66847A,
+				071E16BC153581179E2C6596,
+				A0CE545C8D1B9BE95269170E,
+				7D2B0D760F4938A7C1684181,
+				122135FC448E4439EE6EF1A6,
+				23C6F792724750EC3D003402,
+				913340B14F433A89AEF642F4,
+				78A85341E040737AC83A0CFE,
+				EF0CC6777E3855723ABB958B,
+				3ADF46BD809C5FF0AB8C79DD,
+				D52B9C339E24D01B580BDE0B,
+				4021ECEE612D81669C0855B7,
+				011968461AF3CDF1AA1B56A4,
+				79B13AFD1DFB9E43D737F76F,
+				91C7C267209066DF57372956,
+				6684384FCD8BB6C4F78F2B90,
+				94F66793F920694CA91B38FC,
+				151680AEB8651C6EBEA066AF,
+				A201EA538EBA94234830C4AA,
+				D470512C5CBB86CA4DADBA20,
+				B2DB8DE01E3B8C7991283FF2,
+				3FA1E8EF02117C4558E504FF,
+				92AC4633B847763622B61B1D,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FAEDFC77E30439AB033F06E1 = {
+			isa = PBXTargetDependency;
+			target = 5DC61D677659CB93EE502EBC;
+			targetProxy = 6DE1494D6B9BC63E3D72F64D;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2498F69907FF8F5AD4383F18 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_VERSION = 5.0;
+				GENERATE_INFOPLIST_FILE = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				PRODUCT_NAME = MyCloudStorageFileProvider;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MCS_EXTENSION_BUNDLE_ID)";
+				INFOPLIST_FILE = Extension/Info.plist;
+				CODE_SIGN_ENTITLEMENTS = Extension/FileProvider.entitlements;
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5EFECA87EDB6D40348F6D7C5 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_VERSION = 5.0;
+				GENERATE_INFOPLIST_FILE = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				PRODUCT_NAME = MyCloudStorage;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MCS_APP_BUNDLE_ID)";
+				INFOPLIST_FILE = App/Info.plist;
+				CODE_SIGN_ENTITLEMENTS = App/MyCloudStorage.entitlements;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6AFE22E70BE079CBB63426F8 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+			baseConfigurationReference = AB01CFF9E400C74B7AFEA10F;
+		};
+		78B35B5DAB067E78A946D3A6 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_VERSION = 5.0;
+				GENERATE_INFOPLIST_FILE = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				PRODUCT_NAME = MyCloudStorageFileProvider;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MCS_EXTENSION_BUNDLE_ID)";
+				INFOPLIST_FILE = Extension/Info.plist;
+				CODE_SIGN_ENTITLEMENTS = Extension/FileProvider.entitlements;
+				SKIP_INSTALL = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+			};
+			name = Release;
+		};
+		A08235453F87891B35190264 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SWIFT_VERSION = 5.0;
+				GENERATE_INFOPLIST_FILE = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				PRODUCT_NAME = MyCloudStorage;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MCS_APP_BUNDLE_ID)";
+				INFOPLIST_FILE = App/Info.plist;
+				CODE_SIGN_ENTITLEMENTS = App/MyCloudStorage.entitlements;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+			};
+			name = Release;
+		};
+		D48F58F8CA231B2301441318 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				ENABLE_TESTABILITY = YES;
+			};
+			name = Debug;
+			baseConfigurationReference = AB01CFF9E400C74B7AFEA10F;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3F151163F18D9939F677F976 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2498F69907FF8F5AD4383F18,
+				78B35B5DAB067E78A946D3A6,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6806CF7B08C9A4DEF250C948 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5EFECA87EDB6D40348F6D7C5,
+				A08235453F87891B35190264,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1806D8FE767B99D399E13F3 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D48F58F8CA231B2301441318,
+				6AFE22E70BE079CBB63426F8,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}

@@ -1,0 +1,42 @@
+# Alternative to Scripts/generate_xcodeproj.py for people who use XcodeGen (brew install xcodegen; xcodegen).
+name: MyCloudStorage
+options:
+  deploymentTarget:
+    macOS: "15.0"
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+targets:
+  MyCloudStorage:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/CloudCore
+      - Sources/MyCloudStorageApp
+    dependencies:
+      - target: MyCloudStorageFileProvider
+      - sdk: libsqlite3.tbd
+    settings:
+      base:
+        PRODUCT_NAME: MyCloudStorage
+        PRODUCT_BUNDLE_IDENTIFIER: $(MCS_APP_BUNDLE_ID)
+        INFOPLIST_FILE: App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: App/MyCloudStorage.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_VERSION: "5.0"
+  MyCloudStorageFileProvider:
+    type: app-extension
+    platform: macOS
+    sources:
+      - Sources/CloudCore
+      - Sources/FileProviderExtension
+    dependencies:
+      - sdk: libsqlite3.tbd
+    settings:
+      base:
+        PRODUCT_NAME: MyCloudStorageFileProvider
+        PRODUCT_BUNDLE_IDENTIFIER: $(MCS_EXTENSION_BUNDLE_ID)
+        INFOPLIST_FILE: Extension/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Extension/FileProvider.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_VERSION: "5.0"

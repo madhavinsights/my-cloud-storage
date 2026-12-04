@@ -1,0 +1,30 @@
+// Signing and identifiers shared by the app and the Finder extension.
+// Do not put your own values here. Create Config/Signing.local.xcconfig (ignored by git)
+// with your two values; it overrides the placeholders below:
+//   DEVELOPMENT_TEAM = <your 10-character Apple team ID>
+//   MCS_BUNDLE_PREFIX = <a reverse-DNS name you control, e.g. com.yourname.mycloudstorage>
+// Everything else (app group, keychain group, extension ID) is derived from these two values.
+
+DEVELOPMENT_TEAM = ABCDE12345
+MCS_BUNDLE_PREFIX = com.example.mycloudstorage
+
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = Apple Development
+ENABLE_HARDENED_RUNTIME = YES
+MACOSX_DEPLOYMENT_TARGET = 15.0
+SWIFT_VERSION = 5.0
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
+
+MCS_APP_BUNDLE_ID = $(MCS_BUNDLE_PREFIX)
+MCS_EXTENSION_BUNDLE_ID = $(MCS_BUNDLE_PREFIX).FileProvider
+// macOS-style app group (team ID prefix). Shared by the app and the extension for the database and staged uploads.
+MCS_APP_GROUP = $(DEVELOPMENT_TEAM).$(MCS_BUNDLE_PREFIX)
+// Keychain access group for Google sign-in tokens, shared by the app and the extension.
+MCS_KEYCHAIN_GROUP = $(DEVELOPMENT_TEAM).$(MCS_BUNDLE_PREFIX).tokens
+
+// Google OAuth client (not checked in). Copy Google.example.xcconfig to Google.xcconfig.
+#include? "Google.xcconfig"
+
+// Your own team ID and bundle prefix (not checked in). Must come last so it overrides the placeholders.
+#include? "Signing.local.xcconfig"
