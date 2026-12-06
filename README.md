@@ -43,6 +43,14 @@ MCS_SKIP_APP=1 swift test
 
 Never commit `Config/Google.xcconfig` or `Config/Signing.local.xcconfig`; both are in `.gitignore`.
 
+## Author
+
+**Madhav Kushwaha**, SEO and digital marketing consultant based in Nepal (technical SEO, AI SEO, AEO and GEO). Trainer at ODcrU Academy and TechAxis Institute.
+
+- Website: [madhavkushwaha.com](https://madhavkushwaha.com)
+- CV and portfolio: [madhav.info.np](https://madhav.info.np)
+- Email: hi@madhavkushwaha.com
+
 ## License
 
 [MIT](LICENSE)
